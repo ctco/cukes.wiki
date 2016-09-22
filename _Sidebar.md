@@ -5,6 +5,7 @@ Menu
 
 - [[Home]]
 - [[Architecture]]
+- [[Configuration]]
 - [[Test Samples]]
 
 ### **Step Definitions**
