@@ -14,7 +14,7 @@ content type is **@var@**                 | Description | Sample
 queryParam **@var@** is **@var@**         | Description | Sample
 formParam **@var@** is **@var@**          | Description | Sample
 request body **@var@**                    | Description | Sample
-request body: **@var@**                   | Description | Sample
+request body: ...                         | Description | Sample
 request body from file **@var@**          | Description | Sample
 request body is a multipart file **@var@**| Description | Sample
 session ID **@var@**                      | Description | Sample
