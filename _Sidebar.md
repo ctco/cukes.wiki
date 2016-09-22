@@ -1,4 +1,4 @@
-[[https://raw.githubusercontent.com/ctco/cukes-rest/master/assets/cucumber-menu.png]
+![](https://raw.githubusercontent.com/ctco/cukes-rest/master/assets/cucumber-menu.png)
 
 Menu
 ===============
