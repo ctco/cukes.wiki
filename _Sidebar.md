@@ -4,11 +4,9 @@ Menu
 ===============
 
 - [[Home]]
-- [[Gallery]]
+- [[Test Samples]]
 
-###Communication
-- [URL](http://URL)
-
-
-### [API Reference](URL)
-* [TEXT](URL)
+### **Step Definitions**
+- [[Given]]
+- [[When]]
+- [[Then]]
