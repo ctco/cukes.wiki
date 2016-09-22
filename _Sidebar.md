@@ -4,6 +4,7 @@ Menu
 ===============
 
 - [[Home]]
+- [[Architecture]]
 - [[Test Samples]]
 
 ### **Step Definitions**
