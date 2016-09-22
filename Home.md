@@ -1,4 +1,4 @@
-![Cukes-REST](https://github.com/ctco/cukes-rest/raw/master/cukes-rest-logo.png)
+![Cukes-REST](https://github.com/ctco/cukes-rest/raw/master/assets/cukes-rest-logo.png)
 
 Welcome to the **Cukes-REST** Wiki!
 
