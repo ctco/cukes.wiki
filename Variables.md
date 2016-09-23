@@ -23,6 +23,7 @@
 If reading request from file, Cukes-REST will automatically substitute variable placeholders with appropriate values if defined.
 
 Example:
+
     {
         "name" : "{(gadgetName)}"
     }
