@@ -30,11 +30,5 @@ response does not contain property **\<string\>**                              |
 response equals to **\<string\>**                                              | Description | Sample
 response is empty                                                              | Description | Sample
 response is not empty                                                          | Description | Sample
-should wait at most \<**number**\> with interval \<**number**\> until status code \<**number**\> | Description | Sample
-should wait at most \<**number**\> with interval \<**number**\> until status code \<**number**\> or fail with \<**string**\> | Description | Sample
-should wait at most \<**number**\> with interval \<**number**\> until property \<**string**\> equal to \<**string**\> | Description | Sample
-should wait at most \<**number**\> with interval \<**number**\> until property \<**string**\> equal to \<**string**\> or fail with \<**string**\> | Description | Sample
-should wait at most \<**number**\> with interval \<**number**\> until header \<**string**\> equal to \<**string**\> | Description | Sample
-should wait at most \<**number**\> with interval \<**number**\> until header \<**string**\> equal to \<**string**\> or fail with \<**string**\> | Description | Sample
 status code is **\<number\>**                                                  | Description | Sample
 status code is not **\<number\>**                                              | Description | Sample
