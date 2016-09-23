@@ -1,6 +1,6 @@
 ## Sample groups
-[[Variables]]
-[[Files]]
-[[Headers]]
-[[Assertions]]
-[[Plugins]]
+- [[Variables]]
+- [[Files]]
+- [[Headers]]
+- [[Assertions]]
+- [[Plugins]]
