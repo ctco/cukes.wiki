@@ -1,5 +1,3 @@
-## Headers
-
 #### Adding **Accept** header
     Given accept mediaType is JSON 
       or
