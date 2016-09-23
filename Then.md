@@ -2,33 +2,33 @@
 
 Then Step | Description | Sample
 ------------ | ------------- | -------------
-let variable **@var@** equal to header **@var@** value               | Description | Sample
-let variable **@var@** equal to property **@var@** value             | Description | Sample
-response is empty                                                    | Description | Sample
-response is not empty                                                | Description | Sample
-response equals to **@var@**                                         | Description | Sample
-response body not equal to **@var@**                                 | Description | Sample
-response contains **@var@**                                          | Description | Sample
-response body does not contain **@var@**                             | Description | Sample
-response contains property **@var@** containing phrase **@var@**     | Description | Sample
-response contains property **@var@** with value **@var@**            | Description | Sample
-response contains property **@var@** with value                      | Description | Sample
-response contains property **@var@** with value other than **@var@** | Description | Sample
-response contains property **@var@** of type **@var@**               | Description | Sample
-response contains an array **@var@** of size **@var@**               | Description | Sample
-response does not contain property **@var@**                         | Description | Sample
-response contains property **@var@** matching pattern **@var@**      | Description | Sample
-response contains property **@var@** not matching pattern **@var@**  | Description | Sample
-response contains properties from file **@var@**                     | Description | Sample
-response contains properties from json ...                           | Description | Sample
-status code is **@var@**                                             | Description | Sample
-status code is not **@var@**                                         | Description | Sample
-header **@var@** is empty                                            | Description | Sample
-header **@var@** is not empty                                        | Description | Sample
-header **@var@** equal to **@var@**                                  | Description | Sample
-header **@var@** not equal to **@var@**                              | Description | Sample
-header **@var@** contains **@var@**                                  | Description | Sample
-header **@var@** does not contain **@var@**                          | Description | Sample
-header **@var@** ends with pattern **@var@**                         | Description | Sample
-a failure is expected                                                | Description | Sample
-it fails with **@var@**                                              | Description | Sample
+a failure is expected                                                          | Description | Sample
+header **\<string\>** contains **\<string\>**                                  | Description | Sample
+header **\<string\>** does not contain **\<string\>**                          | Description | Sample
+header **\<string\>** ends with pattern **\<string\>**                         | Description | Sample
+header **\<string\>** equal to **\<string\>**                                  | Description | Sample
+header **\<string\>** is empty                                                 | Description | Sample
+header **\<string\>** is not empty                                             | Description | Sample
+header **\<string\>** not equal to **\<string\>**                              | Description | Sample
+it fails with **\<string\>**                                                   | Description | Sample
+let variable **\<string\>** equal to header **\<string\>** value               | Description | Sample
+let variable **\<string\>** equal to property **\<string\>** value             | Description | Sample
+response body does not contain **\<string\>**                                  | Description | Sample
+response body not equal to **\<string\>**                                      | Description | Sample
+response contains **\<string\>**                                               | Description | Sample
+response contains an array **\<string\>** of size **\<string\>**               | Description | Sample
+response contains properties from file **\<string\>**                          | Description | Sample
+response contains properties from json ...                                     | Description | Sample
+response contains property **\<string\>** containing phrase **\<string\>**     | Description | Sample
+response contains property **\<string\>** matching pattern **\<string\>**      | Description | Sample
+response contains property **\<string\>** not matching pattern **\<string\>**  | Description | Sample
+response contains property **\<string\>** of type **\<string\>**               | Description | Sample
+response contains property **\<string\>** with value                           | Description | Sample
+response contains property **\<string\>** with value **\<string\>**            | Description | Sample
+response contains property **\<string\>** with value other than **\<string\>** | Description | Sample
+response does not contain property **\<string\>**                              | Description | Sample
+response equals to **\<string\>**                                              | Description | Sample
+response is empty                                                              | Description | Sample
+response is not empty                                                          | Description | Sample
+status code is **\<number\>**                                                  | Description | Sample
+status code is not **\<number\>**                                              | Description | Sample
