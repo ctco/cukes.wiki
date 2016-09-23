@@ -1,5 +1,3 @@
-## Files
-
 #### Reading Response body from file
     Given request body from file gadgets/requests/newGadget.json
     When the client performs POST request on /gadgets
