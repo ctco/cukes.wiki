@@ -2,7 +2,7 @@
 - [[Variables]]
 - [[Files]]
 - [[Headers]]
-- [[Enrich requests]]
+- [[Enrich request]]
 - [[Assertions]]
 - [[Async requests]]
 - [[Plugins]]
