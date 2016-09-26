@@ -5,4 +5,5 @@
 - [[Enrich request]]
 - [[Assertions]]
 - [[Async requests]]
+- [[Parametrized tests]]
 - [[Plugins]]
