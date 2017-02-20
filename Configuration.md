@@ -20,6 +20,7 @@ Is it possible to override default name for properties file by creating system e
 | cukes.resources_root       | src/test/resources/ | Root folder of your resources, relative to the project root                                  |
 | cukes.url_encoding_enabled | false               | Encodes HTTP request URL. Helps in case you have spaces in the request                       |
 | cukes.username             | ---                 | Username to be used for Authentication                                                       |
+| cukes.gzip_support             | true                 | Asks server for HTTP compression (gzip) through the Accept-Encoding header                                                      |
 
 ### Assertion properties
 | Property                               | Default value | Description                                                                        |
